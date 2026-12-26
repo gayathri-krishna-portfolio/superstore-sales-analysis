@@ -31,4 +31,4 @@ Google Sheets | Data Cleaning | Data Analysis | Pivot Tables | KPI Analysis | Da
 [Download the Superstore Sales Analysis Workbook](YOUR_EXCEL_FILE_NAME.xlsx)
 
 ## Author
-Gayathri Krishna
+Gayathri
